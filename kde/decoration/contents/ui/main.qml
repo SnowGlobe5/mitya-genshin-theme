@@ -7,9 +7,7 @@ Decoration {
     property real shimmer: 0.25
     property real scl: 0.7
 
-
     readonly property bool isWinAct: decoration.client.active
-    //
     readonly property bool isWinMax: decoration.client.maximized
 
     readonly property color mityaTeal: isWinAct ? "#B8F9F8" : "#5F8E96"
@@ -34,7 +32,7 @@ Decoration {
 
     // 0 small, 1 big, 2 ring
     function getNode(previous, border) {
-        if ( border && (previous == -1 || previous == 1)) {
+        if (border && (previous == -1 || previous == 1)) {
             let prob = previous == -1 ? 0.1 : 0.2
             if (Math.random() < prob) {
                 return 0
@@ -184,7 +182,7 @@ Decoration {
                     if (i>0){
                         let prev_x, prev_y, len, deltaX, deltaY, shift, prevShift
                         prev_y = (chain.positions[i-1] ? 14 : 25) * deco.scl
-                        prev_x = (start + ((i-1)*38)) * deco.scl
+                        prev_x = (start + ((i-1) * 38)) * deco.scl
 
                         // shorten line by node radius so it doesn't poke into the ring
                         // the amount of overlap depends on the direction
@@ -216,7 +214,7 @@ Decoration {
                         ctx.moveTo(prev_x + doubleShift * (-deltaY/len), prev_y + doubleShift * (deltaX/len))
                         ctx.lineTo(x + doubleShift * (-deltaY/len), y + doubleShift * (deltaX/len))
                         ctx.stroke()
-
+                        //
                         if (doubleShift > 0) {
                             doubleShift = - doubleShift
                             ctx.beginPath()
@@ -289,25 +287,17 @@ Decoration {
     }
 
     Component.onCompleted: {
-        //borders.setBorders(10 * deco.scl)
-        //borders.setTitle(46 * deco.scl)
-        ////
-        //maximizedBorders.setBorders(0)
-        //maximizedBorders.setTitle(46 * deco.scl)
-
         decoration.installTitleItem(titleBar)
         setup()
     }
 
     function setup () {
-        deco.scl = decoration.readConfig("scaling", 7)
-        deco.scl = deco.scl != 0 ? deco.scl : 7
-        deco.scl /= 10
+        let scaling = decoration.readConfig("scaling", 7)
+        scaling = scaling != 0 ? scaling : 7
+        scaling /= 10
+        deco.scl = scaling
         //
-        deco.shimmer = decoration.readConfig("shimmer", 25)
-        deco.shimmer /= 100
-
-        // console.log("scl:", deco.scl, "shimmer:", deco.shimmer)
+        deco.shimmer = decoration.readConfig("shimmer", 25) / 100
 
         borders.setBorders(Math.round(10 * deco.scl))
         borders.setTitle(Math.round(46 * deco.scl))
