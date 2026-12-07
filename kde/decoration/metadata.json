@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "KWin/Decoration",
+  "KPlugin": {
+    "Id": "snowglobe5.mitya.decoration",
+    "Name": "Mitya",
+    "Description": "Window decoration inspired by Mitya from Genshin Impact.",
+    "Authors": [{ "Name": "SnowGlobe5" }],
+    "Copyright": "© 2026 SnowGlobe5",
+    "License": "MIT",
+    "Version": "0.0.1",
+    "Website": "https://github.com/SnowGlobe5/mitya-genshin-theme",
+    "BugReportUrl": "https://github.com/SnowGlobe5/mitya-genshin-theme/issues"
+  }
+}

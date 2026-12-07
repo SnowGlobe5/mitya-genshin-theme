@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+  <class>ConfigDialog</class>
+  <widget class="QWidget" name="ConfigDialog">
+    <property name="geometry">
+      <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>541</width>
+        <height>120</height>
+      </rect>
+    </property>
+    <layout class="QHBoxLayout" name="horizontalLayout">
+      <item>
+        <layout class="QFormLayout" name="formLayout">
+          <item row="0" column="0">
+            <widget class="QLabel" name="label">
+              <property name="text">
+                <string>Scale</string>
+              </property>
+            </widget>
+          </item>
+          <item row="0" column="1">
+            <widget class="QSlider" name="kcfg_scaling">
+              <property name="minimum">
+                <number>4</number>
+              </property>
+              <property name="maximum">
+                <number>20</number>
+              </property>
+              <property name="singleStep">
+                <number>1</number>
+              </property>
+              <property name="orientation">
+                <enum>Qt::Orientation::Horizontal</enum>
+              </property>
+              <property name="tickPosition">
+                <enum>QSlider::TickPosition::TicksBelow</enum>
+              </property>
+              <property name="tickInterval">
+                <number>1</number>
+              </property>
+            </widget>
+          </item>
+          <item row="1" column="0">
+            <widget class="QLabel" name="label_2">
+              <property name="text">
+                <string>Shimmer</string>
+              </property>
+            </widget>
+          </item>
+          <item row="1" column="1">
+            <widget class="QSlider" name="kcfg_shimmer">
+              <property name="minimum">
+                <number>0</number>
+              </property>
+              <property name="maximum">
+                <number>100</number>
+              </property>
+              <property name="singleStep">
+                <number>5</number>
+              </property>
+              <property name="orientation">
+                <enum>Qt::Orientation::Horizontal</enum>
+              </property>
+              <property name="tickPosition">
+                <enum>QSlider::TickPosition::TicksBelow</enum>
+              </property>
+              <property name="tickInterval">
+                <number>10</number>
+              </property>
+            </widget>
+          </item>
+        </layout>
+      </item>
+    </layout>
+  </widget>
+  <resources/>
+  <connections/>
+</ui>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--Part of Monotone: https://github.com/sixsixfive/Monotone, released under cc-by-sa_v4-->
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="-3 -3 22 22"><defs><linearGradient id="mitya-gradient" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="22"><stop offset="0" stop-color="#7C6CD7"/><stop offset="1" stop-color="#B8F9F8"/></linearGradient></defs>
+ <g transform="translate(0,3)" fill="url(#mitya-gradient)">
+  <path stroke-width="1.1429" d="m4 4a4 4 0 0 0 -4 4 4 4 0 0 0 4 4 4 4 0 0 0 4 -4 4 4 0 0 0 -4 -4zm0 2a2 2 0 0 1 2 2 2 2 0 0 1 -2 2 2 2 0 0 1 -2 -2 2 2 0 0 1 2 -2z"/>
+  <rect ry="1" height="2" width="8" y="7" x="8"/>
+  <rect ry="1" height="3" width="3" y="8" x="12"/>
+  <rect ry="1" height="2" width="8" y="7" x="6"/>
+ </g>
+ <g opacity=".7" transform="rotate(180 8 6.5)" fill="url(#mitya-gradient)">
+  <path style="" stroke-width="1.1429" d="m4 4a4 4 0 0 0 -4 4 4 4 0 0 0 4 4 4 4 0 0 0 4 -4 4 4 0 0 0 -4 -4zm0 2a2 2 0 0 1 2 2 2 2 0 0 1 -2 2 2 2 0 0 1 -2 -2 2 2 0 0 1 2 -2z"/>
+  <rect style="" ry="1" height="2" width="8" y="7" x="8"/>
+  <rect style="" ry="1" height="3" width="2" y="8" x="13" stroke-width=".8165"/>
+  <rect style="" ry="1" height="2" width="8" y="7" x="6"/>
+  <rect style="" ry=".5" height="3" width="1" y="8" x="11" stroke-width=".57735"/>
+ </g>
+</svg>

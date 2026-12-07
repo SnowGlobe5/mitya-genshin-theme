@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" viewBox="-4 -4 24 24" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="mitya-gradient" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="24"><stop offset="0" stop-color="#7C6CD7"/><stop offset="1" stop-color="#B8F9F8"/></linearGradient></defs>
+<rect x="3" y="4" width="9" height="9" ry="1.2857" style="fill:url(#mitya-gradient);stroke-width:1.2857"/>
+<rect x="1" y="6" width="3" height="1" ry=".5" style="fill:url(#mitya-gradient)"/>
+<rect x="1" y="8" width="3" height="1" ry=".5" style="fill:url(#mitya-gradient)"/>
+<rect x="1" y="10" width="3" height="1" ry=".5" style="fill:url(#mitya-gradient)"/>
+<rect x="11" y="6" width="3" height="1" ry=".5" style="fill:url(#mitya-gradient)"/>
+<rect x="11" y="8" width="3" height="1" ry=".5" style="fill:url(#mitya-gradient)"/>
+<rect x="11" y="10" width="3" height="1" ry=".5" style="fill:url(#mitya-gradient)"/>
+<rect transform="rotate(90)" x="12" y="-8" width="3" height="1" ry=".5" style="fill:url(#mitya-gradient)"/>
+<rect transform="rotate(90)" x="12" y="-10" width="3" height="1" ry=".5" style="fill:url(#mitya-gradient)"/>
+<rect transform="rotate(90)" x="12" y="-6" width="3" height="1" ry=".5" style="fill:url(#mitya-gradient)"/>
+<rect transform="rotate(90)" x="2" y="-8" width="3" height="1" ry=".5" style="fill:url(#mitya-gradient)"/>
+<rect transform="rotate(90)" x="2" y="-10" width="3" height="1" ry=".5" style="fill:url(#mitya-gradient)"/>
+<rect transform="rotate(90)" x="2" y="-6" width="3" height="1" ry=".5" style="fill:url(#mitya-gradient)"/>
+</svg>
