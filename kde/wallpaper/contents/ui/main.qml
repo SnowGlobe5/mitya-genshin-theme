@@ -97,7 +97,7 @@ WallpaperItem {
                             //
                             deform = (wli.configuration.Wave / 100) * frameAnimation.animationValues.low * (breathe + 0.16 * Math.sin(2*Math.PI*x / 1300 - 1.7*frameAnimation.animationValues.time))                            
                             //
-                            // only the ys bounce on their most far from mid point
+                            // points farther from the center line move more
                             point_array.push(Qt.point(x, wli.mid[i/2] + wli.dev[i/2] * (1 + deform)))
                         }
                         return (point_array)
@@ -247,10 +247,9 @@ WallpaperItem {
                     }
                     activityEma += (maxBandVar - activityEma) * (1 - Math.pow(Math.E, - (1 / fpsValues[adaptiveIndex]) / 0.5))
 
-                    // console.warn("Ema: " + activityEma + " bandVar: " + maxBandVar + " fps: " + fpsValues[adaptiveIndex])
                     animationValuesTmp.low = (animationValuesTmp.bands[0] + animationValuesTmp.bands[1] + animationValuesTmp.bands[2] + animationValuesTmp.bands[3]) / 4
-                    // only one notification here
-                    animationValues = animationValuesTmp
+                    animationValues = animationValuesTmp // only one notification here
+
                     if (wli.configuration.AdaptiveFps) {
                         if (activityEma > 2.5 || maxBandVar > 10) {
                             adaptiveIndex = 0

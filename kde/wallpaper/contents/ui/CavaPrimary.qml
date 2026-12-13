@@ -1,4 +1,4 @@
-// Adapted from Plasma Audio Visualizer by Luis Bocanegra (https://github.com/luisbocanegra/audiovisualizer), GPL-3.0
+// Adapted from Plasma Audio Visualizer by Luis Bocanegra (https://github.com/luisbocanegra/plasma-audio-visualizer), GPL-3.0
 import QtQuick
 import com.github.luisbocanegra.audiovisualizer.process
 

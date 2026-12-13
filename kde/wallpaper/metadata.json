@@ -4,7 +4,7 @@
     "Authors": [{ "Name": "SnowGlobe5" }],
     "Description": "Music-reactive animated Mitya wallpaper (requires cava)",
     "Id": "snowglobe5.mitya.wallpaper",
-    "License": "GPL-3.0-or-later",
+    "License": "GPL-3.0-only",
     "Name": "Mitya",
     "Version": "0.0.1",
     "Website": "https://github.com/SnowGlobe5/mitya-genshin-theme"

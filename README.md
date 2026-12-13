@@ -137,7 +137,9 @@ Then use `fill="url(#mitya-bg)"` for the background shape.
 ![icons screenshot](./screenshots/icons.png)
 
 ### Wallpaper
-Animated Mitya wallpaper. The image used is an official HoYoverse wallpaper. The little planets and the line from the image were redrawn as vector shapes. The planets get bigger and their white border is deformed, while the line is deformed only on the curved points, making it taller or shorter. You can customize the effects in the settings with sliders.
+Animated Mitya wallpaper. The image used is an official HoYoverse wallpaper. The little planets and the line from the image were redrawn as vector shapes. The planets get bigger and their white border is deformed, while the line bends more where it is farther from its center, making it taller or shorter. You can customize the effects, the max FPS and when to pause in the settings.
+
+The animation pauses when there is no music or when windows cover the upper 2/3 of the wallpaper (the visible threshold is in the settings), and it starts again when you peek at the desktop. With adaptive FPS on, the frame rate drops with calm music (about 70% less CPU in my tests) and stays at the max with busy music.
 
 
 It needs cava and, for the best performance, [Plasma Audio Visualizer](https://github.com/luisbocanegra/plasma-audio-visualizer/tree/main) installed with its C++ plugin (see its install instructions). Without this it falls back to a Python websocket.
@@ -185,7 +187,7 @@ Mitya-Icons is a recolor of [DarK-icons](https://gitlab.com/sixsixfive/DarK-icon
 
 ### Wallpaper
 
-The cava process handling (`CavaPrimary.qml`, `CavaFallback.qml`, `tools/commandMonitor`) is adapted from [Plasma Audio Visualizer](https://github.com/luisbocanegra/plasma-audio-visualizer/tree/main) by Luis Bocanegra, released under GPL-3.0 (so this code is GPL-3.0 too).
+The cava process handling (`CavaPrimary.qml`, `CavaFallback.qml`, `tools/commandMonitor`) is adapted from [Plasma Audio Visualizer](https://github.com/luisbocanegra/plasma-audio-visualizer/tree/main) by Luis Bocanegra, released under GPL-3.0. The window coverage check (`WindowWatcher.qml`) is adapted from [Smart Video Wallpaper Reborn](https://github.com/luisbocanegra/plasma-smart-video-wallpaper-reborn) by Luis Bocanegra, released under GPL-2.0-or-later, and modified to compute the covered area and to handle peeking at the desktop. For this reason the whole wallpaper package (`kde/wallpaper/`) is released under GPL-3.0 (see `kde/wallpaper/LICENSE`).
 
 
 ## Disclaimer
@@ -200,4 +202,4 @@ If you are a right holder and want any content removed, please open an issue on 
 
 ## License
 
-MIT (unless stated otherwise)
+MIT, except the wallpaper (GPL-3.0) and the icons (CC BY-SA 4.0), see Credits.
