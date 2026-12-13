@@ -9,7 +9,7 @@ MITYA (GENSHIN) KDE THEME (+ SPICETIFY & CODIUM) :3
 KDE Plasma 6 (tested on Fedora 45 with Plasma 6.8, Wayland) and [Spicetify](https://spicetify.app) for the Spotify theme.
 
 ## Install
-Run `bash install.sh` from the repo folder. NOT AUTOMATED: CODIUM SETTINGS, KONSOLE DEFAULT PROFILE (created, needs to be set manually), PAID CURSOR PACK (conversion automated, not buying :3), FONTS.
+Run `bash install.sh` from the repo folder. NOT AUTOMATED: CODIUM SETTINGS, PAID CURSOR PACK (conversion automated, not buying :3), FONTS.
 
 ## Fonts
 

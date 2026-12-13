@@ -28,6 +28,8 @@ ask_bin() {
     esac
 }
 
+echo "YOU NEED TO DO INSTALL MANUALLY: PAID CURSOR PACK (OPTIONAL), CODIUM SETTINGS AND FONTS"
+
 read -r -p "Folder with the extracted Mitya-Lynette .ani files (leave empty to skip): " LYNETTE
 
 if ask_bin "Also apply the theme after installing?"; then
@@ -91,7 +93,9 @@ if ask "Install the KDE theme?"; then
         cp kde/konsole/Mitya.profile kde/konsole/mitya_03.png ~/.local/share/konsole/
         # konsole wants an absolute path for the wallpaper
         sed "s|^Wallpaper=.*|Wallpaper=$HOME/.local/share/konsole/mitya_03.png|" kde/konsole/Mitya.colorscheme > ~/.local/share/konsole/Mitya.colorscheme
-        echo "Set Mitya as the default profile in Konsole > Settings > Manage Profiles"
+        if [ "$APPLY" = 1 ]; then
+            kwriteconfig6 --file konsolerc --group "Desktop Entry" --key DefaultProfile Mitya.profile
+        fi
     fi
 
     if ask "Install the animated wallpaper?"; then
@@ -141,4 +145,5 @@ if ask "Install the Spicetify theme?"; then
     fi
 fi
 
+systemctl --user restart plasma-plasmashell
 echo "Done"
