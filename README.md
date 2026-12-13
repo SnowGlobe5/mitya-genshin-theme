@@ -170,6 +170,8 @@ mkdir -p ~/.icons
 cp -r kde/cursors/Mitya-Cursor ~/.icons/
 ```
 
+![wallpaper gif](./screenshots/cursors.gif)
+
 If you don't want to buy the pack, Mitya-Cursor works anyway and uses Breeze for the missing cursors. There are also a lot of customizable cursors on the KDE Store, you can use one of them instead of Mitya-Lynette by changing the dependencies in `~/.icons/Mitya-Cursor/index.theme`:
 ```ini
 Inherits=Your-Cursor-Theme,breeze_cursors
