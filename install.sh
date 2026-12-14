@@ -28,7 +28,9 @@ ask_bin() {
     esac
 }
 
-echo "YOU NEED TO DO INSTALL MANUALLY: PAID CURSOR PACK (OPTIONAL), CODIUM SETTINGS AND FONTS"
+echo "- THIS SCRIPT IS MADE FOR FEDORA, ON OTHER DISTROS THE STEPS THAT USE DNF ARE SKIPPED AND YOU NEED TO INSTALL THOSE PACKAGES YOURSELF"
+echo "- YOU NEED TO INSTALL MANUALLY: PAID CURSOR PACK (OPTIONAL), CODIUM SETTINGS AND FONTS"
+echo ""
 
 read -r -p "Folder with the extracted Mitya-Lynette .ani files (leave empty to skip): " LYNETTE
 
@@ -58,8 +60,12 @@ if ask "Install the KDE theme?"; then
     fi
 
     if ask "Install the icons?"; then
-        if ask "Install Papirus (needed for the icons that are not recolored, uses sudo dnf)?"; then
-            sudo dnf install -y papirus-icon-theme
+        if command -v dnf > /dev/null; then
+            if ask "Install Papirus (needed for the icons that are not recolored, uses sudo dnf)?"; then
+                sudo dnf install -y papirus-icon-theme || echo "Papirus install failed, install papirus-icon-theme manually"
+            fi
+        else
+            echo "dnf not found, install papirus-icon-theme manually"
         fi
         mkdir -p ~/.local/share/icons
         rm -rf ~/.local/share/icons/Mitya-Icons
@@ -99,13 +105,18 @@ if ask "Install the KDE theme?"; then
     fi
 
     if ask "Install the animated wallpaper?"; then
-        if ask "Install cava and the websocket packages (uses sudo dnf)?"; then
-            sudo dnf install -y cava python3-websockets qt6-qtwebsockets
-        fi
-        if ask "Install Plasma Audio Visualizer for its C++ plugin (adds its OBS repository, uses sudo dnf)?"; then
-            # || true because it errors if the repo is already there
-            sudo dnf config-manager addrepo --from-repofile="https://download.opensuse.org/repositories/home:luisbocanegra/Fedora_$(rpm -E %fedora)/home:luisbocanegra.repo" || true
-            sudo dnf install -y plasma-audio-visualizer
+        if command -v dnf > /dev/null; then
+            if ask "Install cava and the websocket packages (uses sudo dnf)?"; then
+                sudo dnf install -y cava python3-websockets qt6-qtwebsockets || echo "Install failed, install cava, python3-websockets and qt6-qtwebsockets manually"
+            fi
+            if ask "Install Plasma Audio Visualizer for its C++ plugin (adds its OBS repository, uses sudo dnf)?"; then
+                # || true because it errors if the repo is already there
+                sudo dnf config-manager addrepo --from-repofile="https://download.opensuse.org/repositories/home:luisbocanegra/Fedora_$(rpm -E %fedora)/home:luisbocanegra.repo" || true
+                sudo dnf install -y plasma-audio-visualizer || echo "Plasma Audio Visualizer install failed, see https://github.com/luisbocanegra/plasma-audio-visualizer"
+            fi
+        else
+            echo "dnf not found, install cava and the Python/Qt websocket packages manually"
+            echo "For the C++ plugin (optional) see https://github.com/luisbocanegra/plasma-audio-visualizer"
         fi
         mkdir -p ~/.local/share/plasma/wallpapers
         rm -rf ~/.local/share/plasma/wallpapers/snowglobe5.mitya.wallpaper
@@ -145,5 +156,5 @@ if ask "Install the Spicetify theme?"; then
     fi
 fi
 
-systemctl --user restart plasma-plasmashell
+systemctl --user restart plasma-plasmashell || true
 echo "Done"

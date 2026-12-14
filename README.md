@@ -9,7 +9,7 @@ MITYA (GENSHIN) KDE THEME (+ SPICETIFY & CODIUM) :3
 KDE Plasma 6 (tested on Fedora 45 with Plasma 6.8, Wayland) and [Spicetify](https://spicetify.app) for the Spotify theme.
 
 ## Install
-Run `bash install.sh` from the repo folder. NOT AUTOMATED: CODIUM SETTINGS, PAID CURSOR PACK (conversion automated, not buying :3), FONTS.
+Run `bash install.sh` from the repo folder. It works fully on Fedora only, on other distros the dnf steps are skipped and you need to install those packages yourself. NOT AUTOMATED: CODIUM SETTINGS, PAID CURSOR PACK (conversion automated, not buying :3), FONTS.
 
 ## Fonts
 
@@ -170,7 +170,7 @@ mkdir -p ~/.icons
 cp -r kde/cursors/Mitya-Cursor ~/.icons/
 ```
 
-![wallpaper gif](./screenshots/cursors.gif)
+![cursors gif](./screenshots/cursors.gif)
 
 If you don't want to buy the pack, Mitya-Cursor works anyway and uses Breeze for the missing cursors. There are also a lot of customizable cursors on the KDE Store, you can use one of them instead of Mitya-Lynette by changing the dependencies in `~/.icons/Mitya-Cursor/index.theme`:
 ```ini
