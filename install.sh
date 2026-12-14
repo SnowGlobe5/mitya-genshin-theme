@@ -156,5 +156,7 @@ if ask "Install the Spicetify theme?"; then
     fi
 fi
 
-systemctl --user restart plasma-plasmashell || true
+if [ "$APPLY" = 1 ]; then
+    systemctl --user restart plasma-plasmashell || true
+fi
 echo "Done"
